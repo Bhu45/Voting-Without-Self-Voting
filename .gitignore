@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test and type caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment and database files
+.env
+.env.*
+!.env.example
+voting.db
+*.db
